@@ -1,0 +1,132 @@
+body{
+    background-image: url('images/benuoc.jpg');
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: background-image 1s ease;
+
+}
+#change{
+    padding: 10px 20px;
+    border-radius: 10%;
+    margin-top:20px;
+    transition: 0.3s;
+    position: fixed;
+}
+#change:hover{
+    background-color:grey;
+}
+#shark{
+    left:100px; top:400px;
+    position: absolute;
+    animation-name:Shark;
+    animation-duration: 8s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-play-state: running;
+}
+@keyframes Shark{
+    0% {left:100px;top:400px;}
+    20% {left:300px;top:400px;}
+    40% {left:500px;top:300px;}
+    50% {left:600px;top:50px;}
+    60% {left:600px;top:100px;}
+    80% {left:500px;top:200px;}
+    100% {left:100px;top:400px; transform:scaleX(-1)}
+}
+#diver1{
+    width:130px;
+    position: absolute;
+    animation-name: diver1;
+    animation-duration: 10s;
+    animation-timing-function:ease-in-out;
+    animation-iteration-count: infinite;
+    animation-play-state: running;
+}
+@keyframes diver1 {
+    0% { left:100px; top: 100px; }
+    40% { left:300px; top: 250px; }
+    50% {left:600px; top: 300px;}
+    60% {left:500px;top:50px;}
+    80% {left:400px;top:200px;}
+    100% { left:100; top: 100; transform: scaleX(-1); }
+}
+#diver2{
+    width:100px;
+    position: absolute;
+    animation-name: diver2;
+    animation-duration: 10s;
+    animation-timing-function:ease-in-out;
+    animation-iteration-count: infinite;
+    animation-play-state: running;
+}
+@keyframes diver2 {
+    0% { left:400px; top: 70%; }
+    50% { left:600px; top: 40%; }
+    80% {left:600px;top:200px;}
+    100% { left: 5%; top: 70%; transform: scaleX(-1); }
+}
+#diver3{
+    width:120px;
+    position: absolute;
+    animation-name: diver3;
+    animation-duration: 10s;
+    animation-timing-function:ease-in-out;
+    animation-iteration-count: infinite;
+    animation-play-state: running;
+}
+@keyframes diver3 {
+    0% { left:300px; top: 300px; }
+    40% {left:400px;top:200px}
+    50% { left:600px; top: 300px; }
+    60% {left:600px;top:200px;}
+    80% {left:500px;top:300px;}
+    100% { left: 5%; top: 70%; transform: scaleX(-1); }
+}
+#fish1{
+    width:200px;
+    position: absolute;
+    animation-name: fish1;
+    animation-duration: 15s;
+    animation-timing-function:ease-in-out;
+    animation-iteration-count: infinite;
+    animation-play-state: running;
+}
+@keyframes fish1{
+    0% {left:100px;top:500px;}
+    40% {left:500px;top:400px;}
+    50% {left:600px;top:400px;}
+    80% {left:500px;top:300px;}
+    100% {left:100px;top:400px; transform:scaleX(-1)}
+}
+#fish2{
+    position: absolute;
+    animation-name: fish2;
+    animation-duration: 15s;
+    animation-timing-function:ease-in-out;
+    animation-iteration-count: infinite;
+    animation-play-state: running;
+}
+@keyframes fish2{
+   0% {left:200px;top:300px;}
+    40% {left:500px;top:400px;}
+    50% {left:700px;top:60px;}
+    80% {left:500px;top:300px;}
+    100% {left:200px;top:200px; transform:scaleX(-1)}
+}
+#turtle{
+    position: absolute;
+    animation-name:turtle;
+    animation-duration: 20s;
+    animation-timing-function:ease-in-out;
+    animation-iteration-count: infinite;
+    animation-play-state: running;
+}
+@keyframes turtle {
+    0% { left: 200px;top:150px }
+    20% {left:300px;top:300px}
+    40% {left:500px; top:200px;}
+    50% {left:750px;top:100px}
+    60% {left:600px; top:300px;}
+    100% { left:300px;top:200px; transform: scaleX(-1); }
+}
